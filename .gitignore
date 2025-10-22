@@ -1,0 +1,7 @@
+/vendor/
+/storage/tokens/tokens.json
+/.env
+/composer.lock
+/.phpunit.result.cache
+/.DS_Store
+/phpunit.xml
